@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-27T20:04:46.690546+00:00",
+  "updated_at": "2026-11-28T19:00:16.477877+00:00",
   "topics": [
+    {
+      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+      "description": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP […]"
+    },
     {
       "title": "Artemis III Astronaut Andre Douglas Visits VAB",
       "category": "Ciência",
@@ -63,13 +70,6 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/",
       "description": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office. “I remember a poignant dialogue we had after the space shuttle Challenger"
-    },
-    {
-      "title": "Eye of the Sahara",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/eye-of-the-sahara/",
-      "description": "The Richat Structure, also known as the “Eye of the Sahara,” is seen from the International Space Station as it orbited above on Nov. 14, 2026. It is an eroded geological dome about 100 million years old created by igneous activity and uplift in the nation of Mauritania. In this type of geologic structure, rocks […]"
     }
   ]
 }
