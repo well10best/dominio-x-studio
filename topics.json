@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-11-29T19:26:56.546037+00:00",
+  "updated_at": "2026-12-01T00:11:11.276321+00:00",
   "topics": [
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "category": "Astronomia",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "description": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]"
+    },
+    {
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "category": "Astronomia",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "description": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before "
+    },
+    {
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "description": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow."
+    },
+    {
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "description": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the or"
+    },
     {
       "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
       "category": "Ciência",
@@ -42,34 +70,6 @@
       "source": "NASA",
       "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
       "description": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view."
-    },
-    {
-      "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-      "description": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Eye in […]"
-    },
-    {
-      "title": "Seeking Refuge on Resolution Island",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-      "description": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own."
-    },
-    {
-      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-      "description": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The"
-    },
-    {
-      "title": "NASA Eyes Crop Candidates for Future Menus",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
-      "description": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving. Recent testing points to strawberries, […]"
     }
   ]
 }
