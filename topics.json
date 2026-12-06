@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-05T19:25:16.252216+00:00",
+  "updated_at": "2026-12-06T19:24:55.777178+00:00",
   "topics": [
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "description": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view thi"
+    },
     {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "category": "Ciência",
@@ -63,13 +70,6 @@
       "source": "NASA",
       "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
       "description": "When water is scarce, knowing exactly how it’s been used can make all the difference."
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "description": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]"
     }
   ]
 }
