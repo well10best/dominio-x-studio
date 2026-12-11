@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-10T01:36:53.828436+00:00",
+  "updated_at": "2026-12-11T04:31:58.917297+00:00",
   "topics": [
+    {
+      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
+      "description": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion"
+    },
+    {
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "category": "Astronomia",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "description": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabil"
+    },
+    {
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "category": "Astronomia",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "description": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moo"
+    },
+    {
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "description": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held N"
+    },
+    {
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "description": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galact"
+    },
+    {
+      "title": "A Wet Turnaround for the Four Corners",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "description": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest."
+    },
     {
       "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
       "category": "Ciência",
@@ -30,46 +72,18 @@
       "description": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]"
     },
     {
-      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "category": "Astronomia",
+      "source": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "description": "One mission, two independent spacecraft. After eight years travelling through the inner Solar System and a months-long sequence of arrival manoeuvres, the ESA/JAXA BepiColombo mission now has two orbiters at Mercury. The European Space Agency’s Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency’s Mio orbiter separated from o"
+    },
+    {
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
       "category": "Ciência",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-      "description": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when"
-    },
-    {
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "category": "Astronomia",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "description": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park, a 240-acre development outsi"
-    },
-    {
-      "title": "A Colorful View from the International Space Station",
-      "category": "Astronomia",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "description": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provi"
-    },
-    {
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-      "description": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, "
-    },
-    {
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "category": "Astronomia",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-      "description": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]"
-    },
-    {
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "category": "Astronomia",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-      "description": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]"
+      "source": "ESA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "description": "After eight years of travelling through the inner Solar System, BepiColombo is arriving at Mercury. This page will show the latest updates throughout the mission's arrival."
     }
   ]
 }
