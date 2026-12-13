@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-12T04:22:28.116275+00:00",
+  "updated_at": "2026-12-13T03:04:01.673785+00:00",
   "topics": [
+    {
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "description": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood "
+    },
     {
       "title": "Historical Wind Tunnel Gallery",
       "category": "Ciência",
@@ -63,13 +70,6 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
       "description": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representa"
-    },
-    {
-      "title": "Winglets",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
-      "description": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is an additional component of dr"
     },
     {
       "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
