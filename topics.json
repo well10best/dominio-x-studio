@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-15T08:48:16.483752+00:00",
+  "updated_at": "2026-12-16T05:06:11.816515+00:00",
   "topics": [
+    {
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+      "description": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical exper"
+    },
+    {
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "category": "Astronomia",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+      "description": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecr"
+    },
+    {
+      "title": "Great Egret at NASA Kennedy",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "description": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]"
+    },
+    {
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "category": "Ciência",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "description": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveil"
+    },
+    {
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "category": "Astronomia",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "description": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula."
+    },
     {
       "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
       "category": "Ciência",
@@ -35,41 +70,6 @@
       "source": "NASA",
       "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
       "description": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions."
-    },
-    {
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "description": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]"
-    },
-    {
-      "title": "Record Heat in California’s Coastal Waters",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "description": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs."
-    },
-    {
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "description": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year. Kazakh"
-    },
-    {
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "category": "Astronomia",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "description": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors o"
-    },
-    {
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "category": "Ciência",
-      "source": "NASA",
-      "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "description": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon’s Brood "
     },
     {
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
